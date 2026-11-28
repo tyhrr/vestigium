@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:33:16.129Z",
+  "generatedAt": "2026-11-28T23:40:52.252Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -9,15 +9,6 @@
       "allDay": true,
       "place": "Brezovica",
       "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "Nives_Qi-Lightening (cijeli prostor)",
-      "start": "2026-11-28T17:00:00.000Z",
-      "end": "2026-11-28T18:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
       "location": null
     },
     {
@@ -219,18 +210,18 @@
       "location": null
     },
     {
-      "title": "FINCI ZOOM ANA",
+      "title": "EARTH KEEPERS, Zaježova",
       "start": "2026-12-04",
-      "end": "2026-12-05",
+      "end": "2026-12-11",
       "allDay": true,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "EARTH KEEPERS, Zaježova",
+      "title": "FINCI ZOOM ANA",
       "start": "2026-12-04",
-      "end": "2026-12-11",
+      "end": "2026-12-05",
       "allDay": true,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -267,6 +258,15 @@
       "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-05T08:00:00.000Z",
       "end": "2026-12-05T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Učimo hrvatski - za strance",
+      "start": "2026-12-05T09:00:00.000Z",
+      "end": "2026-12-05T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
