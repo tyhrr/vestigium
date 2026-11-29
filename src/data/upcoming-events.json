@@ -1,34 +1,7 @@
 {
-  "generatedAt": "2026-11-29T07:27:59.740Z",
+  "generatedAt": "2026-11-29T17:51:48.564Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Karmen kreativna radionica",
-      "start": "2026-11-29T09:00:00.000Z",
-      "end": "2026-11-29T10:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Climate Cafe",
-      "start": "2026-11-29T12:00:00.000Z",
-      "end": "2026-11-29T14:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Meditativno crtanje",
-      "start": "2026-11-29T15:00:00.000Z",
-      "end": "2026-11-29T16:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Artivna cijeli prostor",
       "start": "2026-11-29T17:00:00.000Z",
@@ -147,15 +120,6 @@
       "location": null
     },
     {
-      "title": "Obuka AT Ana",
-      "start": "2026-12-02T15:40:00.000Z",
-      "end": "2026-12-02T18:10:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "Klub za osobe starije životne dobi",
       "start": "2026-12-03T09:00:00.000Z",
       "end": "2026-12-03T11:00:00.000Z",
@@ -237,18 +201,18 @@
       "location": null
     },
     {
-      "title": "Eko plac",
+      "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-05T08:00:00.000Z",
-      "end": "2026-12-05T10:00:00.000Z",
+      "end": "2026-12-05T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "ADVENT U VESTIGIUMU",
+      "title": "Eko plac",
       "start": "2026-12-05T08:00:00.000Z",
-      "end": "2026-12-05T11:00:00.000Z",
+      "end": "2026-12-05T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -267,6 +231,42 @@
       "title": "Vanesa pjevanje",
       "start": "2026-12-05T11:00:00.000Z",
       "end": "2026-12-05T13:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Youth club cijeli prostor",
+      "start": "2026-12-05T13:00:00.000Z",
+      "end": "2026-12-05T16:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Nives_Qi_lightening (cijeli prostor)",
+      "start": "2026-12-05T17:00:00.000Z",
+      "end": "2026-12-05T18:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Radionica kuhanja udruga SATTVA",
+      "start": "2026-12-06T09:00:00.000Z",
+      "end": "2026-12-06T12:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Uvodno predavanje AT Ana dvorana",
+      "start": "2026-12-06T14:00:00.000Z",
+      "end": "2026-12-06T15:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
