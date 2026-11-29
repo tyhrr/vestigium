@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-11-28T23:40:52.252Z",
+  "generatedAt": "2026-11-29T07:27:59.740Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Nik i Tom rođendan",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "allDay": true,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
     {
       "title": "Karmen kreativna radionica",
       "start": "2026-11-29T09:00:00.000Z",
@@ -210,18 +201,18 @@
       "location": null
     },
     {
-      "title": "EARTH KEEPERS, Zaježova",
+      "title": "FINCI ZOOM ANA",
       "start": "2026-12-04",
-      "end": "2026-12-11",
+      "end": "2026-12-05",
       "allDay": true,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "FINCI ZOOM ANA",
+      "title": "EARTH KEEPERS, Zaježova",
       "start": "2026-12-04",
-      "end": "2026-12-05",
+      "end": "2026-12-11",
       "allDay": true,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -267,6 +258,15 @@
       "title": "Učimo hrvatski - za strance",
       "start": "2026-12-05T09:00:00.000Z",
       "end": "2026-12-05T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Vanesa pjevanje",
+      "start": "2026-12-05T11:00:00.000Z",
+      "end": "2026-12-05T13:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
