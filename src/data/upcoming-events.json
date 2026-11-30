@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-11-30T00:17:09.864Z",
+  "generatedAt": "2026-11-30T13:41:35.460Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Coworking space Marilia",
-      "start": "2026-11-30T08:00:00.000Z",
-      "end": "2026-11-30T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Zelene košarice - ispred Vestigiuma",
       "start": "2026-11-30T17:00:00.000Z",
@@ -156,18 +147,18 @@
       "location": null
     },
     {
-      "title": "FINCI ZOOM ANA",
+      "title": "EARTH KEEPERS, Zaježova",
       "start": "2026-12-04",
-      "end": "2026-12-05",
+      "end": "2026-12-11",
       "allDay": true,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "EARTH KEEPERS, Zaježova",
+      "title": "FINCI ZOOM ANA",
       "start": "2026-12-04",
-      "end": "2026-12-11",
+      "end": "2026-12-05",
       "allDay": true,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -192,15 +183,6 @@
       "location": null
     },
     {
-      "title": "Eko plac",
-      "start": "2026-12-05T08:00:00.000Z",
-      "end": "2026-12-05T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-05T08:00:00.000Z",
       "end": "2026-12-05T11:00:00.000Z",
@@ -210,9 +192,27 @@
       "location": null
     },
     {
+      "title": "Eko plac",
+      "start": "2026-12-05T08:00:00.000Z",
+      "end": "2026-12-05T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Učimo hrvatski - za strance",
       "start": "2026-12-05T09:00:00.000Z",
       "end": "2026-12-05T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Lutkarska predstava",
+      "start": "2026-12-05T10:00:00.000Z",
+      "end": "2026-12-05T10:45:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
