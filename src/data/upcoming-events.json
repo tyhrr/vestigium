@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-04T04:17:29.326Z",
+  "generatedAt": "2026-12-04T14:51:24.526Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "FINCI ZOOM ANA 10h",
-      "start": "2026-12-04",
-      "end": "2026-12-05",
-      "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "EARTH KEEPERS, Zaježova",
       "start": "2026-12-04",
@@ -21,10 +12,10 @@
       "location": null
     },
     {
-      "title": "Dramazona",
-      "start": "2026-12-04T17:00:00.000Z",
-      "end": "2026-12-04T21:00:00.000Z",
-      "allDay": false,
+      "title": "FINCI ZOOM ANA 10h",
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "allDay": true,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
@@ -39,9 +30,9 @@
       "location": null
     },
     {
-      "title": "Eko plac",
-      "start": "2026-12-05T08:00:00.000Z",
-      "end": "2026-12-05T10:00:00.000Z",
+      "title": "Dramazona",
+      "start": "2026-12-04T17:00:00.000Z",
+      "end": "2026-12-04T21:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -51,6 +42,15 @@
       "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-05T08:00:00.000Z",
       "end": "2026-12-05T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Eko plac",
+      "start": "2026-12-05T08:00:00.000Z",
+      "end": "2026-12-05T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -96,15 +96,6 @@
       "title": "Nives_Qi_lightening (cijeli prostor)",
       "start": "2026-12-05T17:00:00.000Z",
       "end": "2026-12-05T18:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Radionica kuhanja udruga SATTVA",
-      "start": "2026-12-06T09:00:00.000Z",
-      "end": "2026-12-06T12:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -267,6 +258,15 @@
       "title": "Kikulu kids—radionica za djecu 6-12god.",
       "start": "2026-12-10T16:30:00.000Z",
       "end": "2026-12-10T19:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Joga Tatjana",
+      "start": "2026-12-10T19:30:00.000Z",
+      "end": "2026-12-10T20:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
