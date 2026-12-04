@@ -1,54 +1,9 @@
 {
-  "generatedAt": "2026-12-03T02:17:24.270Z",
+  "generatedAt": "2026-12-04T04:17:29.326Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
-      "title": "Klub za osobe starije životne dobi",
-      "start": "2026-12-03T09:00:00.000Z",
-      "end": "2026-12-03T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Textile design, Sol",
-      "start": "2026-12-03T16:00:00.000Z",
-      "end": "2026-12-03T18:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Kikulu kids—radionica za djecu 6-12god.",
-      "start": "2026-12-03T16:30:00.000Z",
-      "end": "2026-12-03T19:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Kreativne radionice za djecu",
-      "start": "2026-12-03T17:00:00.000Z",
-      "end": "2026-12-03T18:30:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "Joga Tatjana",
-      "start": "2026-12-03T19:30:00.000Z",
-      "end": "2026-12-03T20:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "FINCI ZOOM ANA",
+      "title": "FINCI ZOOM ANA 10h",
       "start": "2026-12-04",
       "end": "2026-12-05",
       "allDay": true,
@@ -66,18 +21,18 @@
       "location": null
     },
     {
-      "title": "Obuka AT Ana",
-      "start": "2026-12-04T16:30:00.000Z",
-      "end": "2026-12-04T18:30:00.000Z",
+      "title": "Dramazona",
+      "start": "2026-12-04T17:00:00.000Z",
+      "end": "2026-12-04T21:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Dramazona",
+      "title": "Obuka AT Ana",
       "start": "2026-12-04T17:00:00.000Z",
-      "end": "2026-12-04T21:00:00.000Z",
+      "end": "2026-12-04T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -267,6 +222,51 @@
       "title": "Coworking space Marilia",
       "start": "2026-12-09T08:30:00.000Z",
       "end": "2026-12-09T11:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Terapijska Yoga Iva",
+      "start": "2026-12-09T09:45:00.000Z",
+      "end": "2026-12-09T10:45:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Tanja dvorana",
+      "start": "2026-12-09T15:30:00.000Z",
+      "end": "2026-12-09T16:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
+      "start": "2026-12-10T05:00:00.000Z",
+      "end": "2026-12-10T12:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Textile design, Sol",
+      "start": "2026-12-10T16:00:00.000Z",
+      "end": "2026-12-10T18:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Kikulu kids—radionica za djecu 6-12god.",
+      "start": "2026-12-10T16:30:00.000Z",
+      "end": "2026-12-10T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
