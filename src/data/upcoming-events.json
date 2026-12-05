@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:51:24.526Z",
+  "generatedAt": "2026-12-05T21:01:58.949Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -7,105 +7,6 @@
       "start": "2026-12-04",
       "end": "2026-12-11",
       "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "FINCI ZOOM ANA 10h",
-      "start": "2026-12-04",
-      "end": "2026-12-05",
-      "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Obuka AT Ana",
-      "start": "2026-12-04T17:00:00.000Z",
-      "end": "2026-12-04T19:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Dramazona",
-      "start": "2026-12-04T17:00:00.000Z",
-      "end": "2026-12-04T21:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "ADVENT U VESTIGIUMU",
-      "start": "2026-12-05T08:00:00.000Z",
-      "end": "2026-12-05T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Eko plac",
-      "start": "2026-12-05T08:00:00.000Z",
-      "end": "2026-12-05T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Učimo hrvatski - za strance",
-      "start": "2026-12-05T09:00:00.000Z",
-      "end": "2026-12-05T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Lutkarska predstava",
-      "start": "2026-12-05T10:00:00.000Z",
-      "end": "2026-12-05T10:45:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Vanesa pjevanje",
-      "start": "2026-12-05T11:00:00.000Z",
-      "end": "2026-12-05T13:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Youth club cijeli prostor",
-      "start": "2026-12-05T13:00:00.000Z",
-      "end": "2026-12-05T16:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Nives_Qi_lightening (cijeli prostor)",
-      "start": "2026-12-05T17:00:00.000Z",
-      "end": "2026-12-05T18:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Uvodno predavanje AT Ana dvorana",
-      "start": "2026-12-06T14:00:00.000Z",
-      "end": "2026-12-06T15:30:00.000Z",
-      "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
@@ -267,6 +168,105 @@
       "title": "Joga Tatjana",
       "start": "2026-12-10T19:30:00.000Z",
       "end": "2026-12-10T20:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
+      "start": "2026-12-11T05:00:00.000Z",
+      "end": "2026-12-11T13:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Dramazona",
+      "start": "2026-12-11T17:00:00.000Z",
+      "end": "2026-12-11T21:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Makrame, Fantea",
+      "start": "2026-12-11T17:30:00.000Z",
+      "end": "2026-12-11T19:30:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "🎲 Boardgames night - placeholder",
+      "start": "2026-12-11T18:00:00.000Z",
+      "end": "2026-12-11T21:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Carnival Hubs & Territories Celebration",
+      "start": "2026-12-11T21:00:00.000Z",
+      "end": "2026-12-11T23:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "ADVENT U VESTIGIUMU",
+      "start": "2026-12-12T08:00:00.000Z",
+      "end": "2026-12-12T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Eko plac",
+      "start": "2026-12-12T08:00:00.000Z",
+      "end": "2026-12-12T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Učimo hrvatski - za strance",
+      "start": "2026-12-12T09:00:00.000Z",
+      "end": "2026-12-12T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "STITCH & BITCH _ kružok za ručni rad",
+      "start": "2026-12-12T09:30:00.000Z",
+      "end": "2026-12-12T12:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Lutkarska predstava",
+      "start": "2026-12-12T10:00:00.000Z",
+      "end": "2026-12-12T10:45:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Youth club cijeli prostor",
+      "start": "2026-12-12T13:00:00.000Z",
+      "end": "2026-12-12T16:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
