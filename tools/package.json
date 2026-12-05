@@ -3,6 +3,6 @@
   "private": true,
   "description": "Dependencies of tools/fetch-events.mjs",
   "dependencies": {
-    "node-ical": "0.20.1"
+    "node-ical": "0.27.7"
   }
 }
