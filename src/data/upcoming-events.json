@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:21:02.076Z",
+  "generatedAt": "2026-12-07T22:52:33.841Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -7,33 +7,6 @@
       "start": "2026-12-04",
       "end": "2026-12-11",
       "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Coworking space Marilia",
-      "start": "2026-12-07T08:00:00.000Z",
-      "end": "2026-12-07T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Zelene košarice - ispred Vestigiuma",
-      "start": "2026-12-07T17:00:00.000Z",
-      "end": "2026-12-07T17:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Yoga Ivana",
-      "start": "2026-12-07T19:00:00.000Z",
-      "end": "2026-12-07T20:00:00.000Z",
-      "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
@@ -267,6 +240,33 @@
       "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
       "start": "2026-12-13T05:00:00.000Z",
       "end": "2026-12-13T14:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Nives_Qi_lightening humanitarna meditacija",
+      "start": "2026-12-13T15:30:00.000Z",
+      "end": "2026-12-13T17:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Ana dvorana",
+      "start": "2026-12-13T17:30:00.000Z",
+      "end": "2026-12-13T19:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
+      "start": "2026-12-14T05:00:00.000Z",
+      "end": "2026-12-14T10:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
