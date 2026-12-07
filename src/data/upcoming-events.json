@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:14:07.118Z",
+  "generatedAt": "2026-12-07T08:21:02.076Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -24,15 +24,6 @@
       "title": "Zelene košarice - ispred Vestigiuma",
       "start": "2026-12-07T17:00:00.000Z",
       "end": "2026-12-07T17:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "MALA ŠKOLA ŠIVANJA",
-      "start": "2026-12-07T17:00:00.000Z",
-      "end": "2026-12-07T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -237,15 +228,6 @@
       "location": null
     },
     {
-      "title": "Učimo hrvatski - za strance",
-      "start": "2026-12-12T09:00:00.000Z",
-      "end": "2026-12-12T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "STITCH & BITCH _ kružok za ručni rad",
       "start": "2026-12-12T09:30:00.000Z",
       "end": "2026-12-12T12:00:00.000Z",
@@ -267,6 +249,24 @@
       "title": "Youth club cijeli prostor",
       "start": "2026-12-12T13:00:00.000Z",
       "end": "2026-12-12T16:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Kristina Simon rođendan cijeli prostor",
+      "start": "2026-12-12T16:00:00.000Z",
+      "end": "2026-12-12T21:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
+      "start": "2026-12-13T05:00:00.000Z",
+      "end": "2026-12-13T14:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
