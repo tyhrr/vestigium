@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:52:47.540Z",
+  "generatedAt": "2026-12-07T00:14:07.118Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -7,15 +7,6 @@
       "start": "2026-12-04",
       "end": "2026-12-11",
       "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Artivna cijeli prostor",
-      "start": "2026-12-06T17:00:00.000Z",
-      "end": "2026-12-06T19:00:00.000Z",
-      "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
@@ -228,18 +219,18 @@
       "location": null
     },
     {
-      "title": "Eko plac",
+      "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-12T08:00:00.000Z",
-      "end": "2026-12-12T10:00:00.000Z",
+      "end": "2026-12-12T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "ADVENT U VESTIGIUMU",
+      "title": "Eko plac",
       "start": "2026-12-12T08:00:00.000Z",
-      "end": "2026-12-12T11:00:00.000Z",
+      "end": "2026-12-12T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -267,6 +258,15 @@
       "title": "Lutkarska predstava",
       "start": "2026-12-12T10:00:00.000Z",
       "end": "2026-12-12T10:45:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Youth club cijeli prostor",
+      "start": "2026-12-12T13:00:00.000Z",
+      "end": "2026-12-12T16:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
