@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:52:33.841Z",
+  "generatedAt": "2026-12-08T10:55:59.532Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -31,8 +31,8 @@
     },
     {
       "title": "Obuka AT Ana dvorana",
-      "start": "2026-12-08T15:45:00.000Z",
-      "end": "2026-12-08T18:15:00.000Z",
+      "start": "2026-12-08T16:00:00.000Z",
+      "end": "2026-12-08T18:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
