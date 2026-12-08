@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:55:59.532Z",
+  "generatedAt": "2026-12-08T23:33:49.690Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -9,69 +9,6 @@
       "allDay": true,
       "place": "Vrbani",
       "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Klub za osobe starije životne dobi",
-      "start": "2026-12-08T09:00:00.000Z",
-      "end": "2026-12-08T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Nives",
-      "start": "2026-12-08T11:30:00.000Z",
-      "end": "2026-12-08T12:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Obuka AT Ana dvorana",
-      "start": "2026-12-08T16:00:00.000Z",
-      "end": "2026-12-08T18:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Zelene košarice",
-      "start": "2026-12-08T17:00:00.000Z",
-      "end": "2026-12-08T18:00:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "Podsvjesno crtanje",
-      "start": "2026-12-08T17:30:00.000Z",
-      "end": "2026-12-08T19:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Gitara",
-      "start": "2026-12-08T18:30:00.000Z",
-      "end": "2026-12-08T19:15:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "Zbor SingInBreza",
-      "start": "2026-12-08T19:15:00.000Z",
-      "end": "2026-12-08T21:15:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
       "location": null
     },
     {
@@ -270,6 +207,69 @@
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Coworking space Marilia",
+      "start": "2026-12-14T08:00:00.000Z",
+      "end": "2026-12-14T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Marilia Stella ESC sastanak cijeli prostor",
+      "start": "2026-12-14T15:00:00.000Z",
+      "end": "2026-12-14T17:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Zelene košarice - ispred Vestigiuma",
+      "start": "2026-12-14T17:00:00.000Z",
+      "end": "2026-12-14T17:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Uvodno predavanje AT Ana dvorana",
+      "start": "2026-12-14T17:00:00.000Z",
+      "end": "2026-12-14T18:15:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Yoga Ivana",
+      "start": "2026-12-14T19:00:00.000Z",
+      "end": "2026-12-14T20:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Klub za osobe starije životne dobi",
+      "start": "2026-12-15T09:00:00.000Z",
+      "end": "2026-12-15T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Zelene košarice",
+      "start": "2026-12-15T17:00:00.000Z",
+      "end": "2026-12-15T18:00:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
       "location": null
     }
   ]
