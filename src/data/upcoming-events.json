@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:33:49.690Z",
+  "generatedAt": "2026-12-09T11:22:57.277Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -15,15 +15,6 @@
       "title": "Coworking space Marilia",
       "start": "2026-12-09T08:30:00.000Z",
       "end": "2026-12-09T11:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Terapijska Yoga Iva",
-      "start": "2026-12-09T09:45:00.000Z",
-      "end": "2026-12-09T10:45:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -120,18 +111,18 @@
       "location": null
     },
     {
-      "title": "ADVENT U VESTIGIUMU",
+      "title": "Eko plac",
       "start": "2026-12-12T08:00:00.000Z",
-      "end": "2026-12-12T11:00:00.000Z",
+      "end": "2026-12-12T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Eko plac",
+      "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-12T08:00:00.000Z",
-      "end": "2026-12-12T10:00:00.000Z",
+      "end": "2026-12-12T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -270,6 +261,15 @@
       "allDay": false,
       "place": "Brezovica",
       "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Podsvjesno crtanje",
+      "start": "2026-12-15T17:30:00.000Z",
+      "end": "2026-12-15T19:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
       "location": null
     }
   ]
