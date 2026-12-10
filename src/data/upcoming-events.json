@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:22:57.277Z",
+  "generatedAt": "2026-12-10T18:12:00.383Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -7,42 +7,6 @@
       "start": "2026-12-04",
       "end": "2026-12-11",
       "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Coworking space Marilia",
-      "start": "2026-12-09T08:30:00.000Z",
-      "end": "2026-12-09T11:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Tanja dvorana",
-      "start": "2026-12-09T15:30:00.000Z",
-      "end": "2026-12-09T16:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
-      "start": "2026-12-10T05:00:00.000Z",
-      "end": "2026-12-10T12:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Textile design, Sol",
-      "start": "2026-12-10T16:00:00.000Z",
-      "end": "2026-12-10T18:00:00.000Z",
-      "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
@@ -267,6 +231,42 @@
       "title": "Podsvjesno crtanje",
       "start": "2026-12-15T17:30:00.000Z",
       "end": "2026-12-15T19:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Gitara",
+      "start": "2026-12-15T18:30:00.000Z",
+      "end": "2026-12-15T19:15:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Zbor SingInBreza",
+      "start": "2026-12-15T19:15:00.000Z",
+      "end": "2026-12-15T21:15:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Coworking space Marilia",
+      "start": "2026-12-16T08:30:00.000Z",
+      "end": "2026-12-16T11:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Terapijska Yoga Iva",
+      "start": "2026-12-16T09:45:00.000Z",
+      "end": "2026-12-16T10:45:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
