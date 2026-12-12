@@ -1,52 +1,7 @@
 {
-  "generatedAt": "2026-12-11T09:14:51.897Z",
+  "generatedAt": "2026-12-12T02:32:39.764Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
-      "start": "2026-12-11T05:00:00.000Z",
-      "end": "2026-12-11T13:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Dramazona",
-      "start": "2026-12-11T17:00:00.000Z",
-      "end": "2026-12-11T21:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Makrame, Fantea",
-      "start": "2026-12-11T17:30:00.000Z",
-      "end": "2026-12-11T19:30:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "🎲 Boardgames night - placeholder",
-      "start": "2026-12-11T18:00:00.000Z",
-      "end": "2026-12-11T21:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Carnival Hubs & Territories Celebration",
-      "start": "2026-12-11T21:00:00.000Z",
-      "end": "2026-12-11T23:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-12T08:00:00.000Z",
@@ -114,15 +69,6 @@
       "title": "Nives_Qi_lightening humanitarna meditacija",
       "start": "2026-12-13T15:30:00.000Z",
       "end": "2026-12-13T17:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Ana dvorana",
-      "start": "2026-12-13T17:30:00.000Z",
-      "end": "2026-12-13T19:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -270,6 +216,60 @@
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Kikulu kids—radionica za djecu 6-12god.",
+      "start": "2026-12-17T16:30:00.000Z",
+      "end": "2026-12-17T19:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Kreativne radionice za djecu",
+      "start": "2026-12-17T17:00:00.000Z",
+      "end": "2026-12-17T18:30:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Joga Tatjana",
+      "start": "2026-12-17T19:30:00.000Z",
+      "end": "2026-12-17T20:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Makrame Mateja",
+      "start": "2026-12-18T17:00:00.000Z",
+      "end": "2026-12-18T19:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Dramazona",
+      "start": "2026-12-18T17:00:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Adventsko druženje",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "allDay": true,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
       "location": null
     }
   ]
