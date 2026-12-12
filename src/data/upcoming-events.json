@@ -1,52 +1,7 @@
 {
-  "generatedAt": "2026-12-12T02:32:39.764Z",
+  "generatedAt": "2026-12-12T18:13:41.635Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "ADVENT U VESTIGIUMU",
-      "start": "2026-12-12T08:00:00.000Z",
-      "end": "2026-12-12T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Eko plac",
-      "start": "2026-12-12T08:00:00.000Z",
-      "end": "2026-12-12T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "STITCH & BITCH _ kružok za ručni rad",
-      "start": "2026-12-12T09:30:00.000Z",
-      "end": "2026-12-12T12:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Lutkarska predstava",
-      "start": "2026-12-12T10:00:00.000Z",
-      "end": "2026-12-12T10:45:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Youth club cijeli prostor",
-      "start": "2026-12-12T13:00:00.000Z",
-      "end": "2026-12-12T16:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Kristina Simon rođendan cijeli prostor",
       "start": "2026-12-12T16:00:00.000Z",
@@ -69,6 +24,15 @@
       "title": "Nives_Qi_lightening humanitarna meditacija",
       "start": "2026-12-13T15:30:00.000Z",
       "end": "2026-12-13T17:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Ana dvorana",
+      "start": "2026-12-13T17:30:00.000Z",
+      "end": "2026-12-13T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -270,6 +234,42 @@
       "allDay": true,
       "place": "Brezovica",
       "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "ADVENT U VESTIGIUMU",
+      "start": "2026-12-19T08:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Eko plac",
+      "start": "2026-12-19T08:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "RAZMJENA ODJEĆE",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Sanja radionica",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
       "location": null
     }
   ]
