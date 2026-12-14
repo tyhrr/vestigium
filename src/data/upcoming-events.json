@@ -1,52 +1,7 @@
 {
-  "generatedAt": "2026-12-14T00:55:09.576Z",
+  "generatedAt": "2026-12-14T19:16:18.788Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
-      "start": "2026-12-14T05:00:00.000Z",
-      "end": "2026-12-14T10:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Coworking space Marilia",
-      "start": "2026-12-14T08:00:00.000Z",
-      "end": "2026-12-14T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Marilia Stella ESC sastanak cijeli prostor",
-      "start": "2026-12-14T15:00:00.000Z",
-      "end": "2026-12-14T17:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Zelene košarice - ispred Vestigiuma",
-      "start": "2026-12-14T17:00:00.000Z",
-      "end": "2026-12-14T17:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Uvodno predavanje AT Ana dvorana",
-      "start": "2026-12-14T17:00:00.000Z",
-      "end": "2026-12-14T18:15:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Yoga Ivana",
       "start": "2026-12-14T19:00:00.000Z",
@@ -99,6 +54,15 @@
       "allDay": false,
       "place": "Brezovica",
       "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Rcf 11h",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "allDay": true,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
       "location": null
     },
     {
@@ -183,18 +147,18 @@
       "location": null
     },
     {
-      "title": "Makrame Mateja",
+      "title": "Dramazona",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T19:00:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Dramazona",
+      "title": "Makrame Mateja",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
+      "end": "2026-12-18T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -228,24 +192,6 @@
       "location": null
     },
     {
-      "title": "Habitopia presenting",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Sanja radionica",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "RAZMJENA ODJEĆE",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
@@ -264,9 +210,63 @@
       "location": null
     },
     {
+      "title": "Sanja radionica",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Habitopia presenting",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Youth club cijeli prostor",
       "start": "2026-12-19T13:00:00.000Z",
       "end": "2026-12-19T16:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Qanah božićna proslava cijeli prostor",
+      "start": "2026-12-19T17:00:00.000Z",
+      "end": "2026-12-19T21:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Lunch set up",
+      "start": "2026-12-20T10:00:00.000Z",
+      "end": "2026-12-20T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "British Christmas Lunch",
+      "start": "2026-12-20T11:00:00.000Z",
+      "end": "2026-12-20T14:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Uvodno predavanje AT Ana dvorana",
+      "start": "2026-12-20T14:30:00.000Z",
+      "end": "2026-12-20T15:45:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
