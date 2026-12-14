@@ -1,34 +1,7 @@
 {
-  "generatedAt": "2026-12-13T07:35:18.578Z",
+  "generatedAt": "2026-12-14T00:55:09.576Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
-      "start": "2026-12-13T05:00:00.000Z",
-      "end": "2026-12-13T14:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Nives_Qi_lightening humanitarna meditacija",
-      "start": "2026-12-13T15:30:00.000Z",
-      "end": "2026-12-13T17:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Ana dvorana",
-      "start": "2026-12-13T17:30:00.000Z",
-      "end": "2026-12-13T19:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Ajurvedske konzultacije SATTVA cijeli prostor",
       "start": "2026-12-14T05:00:00.000Z",
@@ -156,6 +129,15 @@
       "location": null
     },
     {
+      "title": "Interna razmjena Lorena",
+      "start": "2026-12-16T16:00:00.000Z",
+      "end": "2026-12-16T19:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Klub za osobe starije životne dobi",
       "start": "2026-12-17T09:00:00.000Z",
       "end": "2026-12-17T11:00:00.000Z",
@@ -201,18 +183,18 @@
       "location": null
     },
     {
-      "title": "Dramazona",
+      "title": "Makrame Mateja",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
+      "end": "2026-12-18T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Makrame Mateja",
+      "title": "Dramazona",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T19:00:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -246,9 +228,9 @@
       "location": null
     },
     {
-      "title": "RAZMJENA ODJEĆE",
+      "title": "Habitopia presenting",
       "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -264,9 +246,27 @@
       "location": null
     },
     {
+      "title": "RAZMJENA ODJEĆE",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Učimo hrvatski - za strance",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Youth club cijeli prostor",
+      "start": "2026-12-19T13:00:00.000Z",
+      "end": "2026-12-19T16:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
