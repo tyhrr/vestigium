@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:34:34.495Z",
+  "generatedAt": "2026-12-16T19:27:36.549Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -7,42 +7,6 @@
       "start": "2026-12-16",
       "end": "2026-12-17",
       "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Coworking space Marilia",
-      "start": "2026-12-16T08:30:00.000Z",
-      "end": "2026-12-16T11:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Terapijska Yoga Iva",
-      "start": "2026-12-16T09:45:00.000Z",
-      "end": "2026-12-16T10:45:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "RCF Ecosystem CoP (International CoP)",
-      "start": "2026-12-16T10:00:00.000Z",
-      "end": "2026-12-16T12:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Interna razmjena Lorena",
-      "start": "2026-12-16T16:00:00.000Z",
-      "end": "2026-12-16T19:00:00.000Z",
-      "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
@@ -93,18 +57,18 @@
       "location": null
     },
     {
-      "title": "Makrame Mateja",
+      "title": "Dramazona",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T19:00:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Dramazona",
+      "title": "Makrame Mateja",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
+      "end": "2026-12-18T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -147,6 +111,15 @@
       "location": null
     },
     {
+      "title": "Sanja radionica",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Habitopia presenting",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
@@ -159,15 +132,6 @@
       "title": "Učimo hrvatski - za strance",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Sanja radionica",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -228,6 +192,15 @@
       "location": null
     },
     {
+      "title": "Zmag 13.30",
+      "start": "2026-12-21",
+      "end": "2026-12-22",
+      "allDay": true,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Coworking space Marilia",
       "start": "2026-12-21T08:00:00.000Z",
       "end": "2026-12-21T10:00:00.000Z",
@@ -264,9 +237,36 @@
       "location": null
     },
     {
+      "title": "Obuka AT Ana dvorana",
+      "start": "2026-12-22T16:30:00.000Z",
+      "end": "2026-12-22T18:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Zelene košarice",
       "start": "2026-12-22T17:00:00.000Z",
       "end": "2026-12-22T18:00:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Podsvjesno crtanje",
+      "start": "2026-12-22T17:30:00.000Z",
+      "end": "2026-12-22T19:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Gitara",
+      "start": "2026-12-22T18:30:00.000Z",
+      "end": "2026-12-22T19:15:00.000Z",
       "allDay": false,
       "place": "Brezovica",
       "address": "Grančarska 2a",
