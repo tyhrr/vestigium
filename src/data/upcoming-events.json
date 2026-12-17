@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-17T09:51:22.952Z",
+  "generatedAt": "2026-12-17T17:55:35.591Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Klub za osobe starije životne dobi",
-      "start": "2026-12-17T09:00:00.000Z",
-      "end": "2026-12-17T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Textile design, Sol",
       "start": "2026-12-17T16:00:00.000Z",
@@ -48,18 +39,18 @@
       "location": null
     },
     {
-      "title": "Dramazona",
+      "title": "Makrame Mateja",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
+      "end": "2026-12-18T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Makrame Mateja",
+      "title": "Dramazona",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T19:00:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -93,15 +84,6 @@
       "location": null
     },
     {
-      "title": "Učimo hrvatski - za strance",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "RAZMJENA ODJEĆE",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
@@ -112,6 +94,15 @@
     },
     {
       "title": "Habitopia presenting",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Učimo hrvatski - za strance",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
       "allDay": false,
@@ -270,6 +261,15 @@
       "allDay": false,
       "place": "Brezovica",
       "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Coworking space Marilia",
+      "start": "2026-12-23T08:30:00.000Z",
+      "end": "2026-12-23T11:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
       "location": null
     }
   ]
