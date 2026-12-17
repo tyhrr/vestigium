@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-16T19:27:36.549Z",
+  "generatedAt": "2026-12-17T01:47:17.892Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Rcf 11h",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Klub za osobe starije životne dobi",
       "start": "2026-12-17T09:00:00.000Z",
@@ -57,18 +48,18 @@
       "location": null
     },
     {
-      "title": "Dramazona",
+      "title": "Makrame Mateja",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
+      "end": "2026-12-18T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Makrame Mateja",
+      "title": "Dramazona",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T19:00:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -84,15 +75,6 @@
       "location": null
     },
     {
-      "title": "Eko plac",
-      "start": "2026-12-19T08:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-19T08:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
@@ -102,16 +84,16 @@
       "location": null
     },
     {
-      "title": "RAZMJENA ODJEĆE",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
+      "title": "Eko plac",
+      "start": "2026-12-19T08:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Sanja radionica",
+      "title": "RAZMJENA ODJEĆE",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
       "allDay": false,
@@ -132,6 +114,15 @@
       "title": "Učimo hrvatski - za strance",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Sanja radionica",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -267,6 +258,15 @@
       "title": "Gitara",
       "start": "2026-12-22T18:30:00.000Z",
       "end": "2026-12-22T19:15:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Zbor SingInBreza",
+      "start": "2026-12-22T19:15:00.000Z",
+      "end": "2026-12-22T21:15:00.000Z",
       "allDay": false,
       "place": "Brezovica",
       "address": "Grančarska 2a",
