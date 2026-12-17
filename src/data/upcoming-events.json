@@ -1,43 +1,7 @@
 {
-  "generatedAt": "2026-12-17T17:55:35.591Z",
+  "generatedAt": "2026-12-17T22:05:41.349Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Textile design, Sol",
-      "start": "2026-12-17T16:00:00.000Z",
-      "end": "2026-12-17T18:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Kikulu kids—radionica za djecu 6-12god.",
-      "start": "2026-12-17T16:30:00.000Z",
-      "end": "2026-12-17T19:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Kreativne radionice za djecu",
-      "start": "2026-12-17T17:00:00.000Z",
-      "end": "2026-12-17T18:30:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "Joga Tatjana",
-      "start": "2026-12-17T19:30:00.000Z",
-      "end": "2026-12-17T20:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Makrame Mateja",
       "start": "2026-12-18T17:00:00.000Z",
@@ -84,7 +48,25 @@
       "location": null
     },
     {
+      "title": "Učimo hrvatski - za strance",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "RAZMJENA ODJEĆE",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Sanja radionica",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
       "allDay": false,
@@ -96,24 +78,6 @@
       "title": "Habitopia presenting",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Učimo hrvatski - za strance",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Sanja radionica",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -267,6 +231,42 @@
       "title": "Coworking space Marilia",
       "start": "2026-12-23T08:30:00.000Z",
       "end": "2026-12-23T11:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Terapijska Yoga Iva",
+      "start": "2026-12-23T09:45:00.000Z",
+      "end": "2026-12-23T10:45:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Interna razmjena Lorena",
+      "start": "2026-12-23T16:00:00.000Z",
+      "end": "2026-12-23T19:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Klub za osobe starije životne dobi",
+      "start": "2026-12-24T09:00:00.000Z",
+      "end": "2026-12-24T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Textile design, Sol",
+      "start": "2026-12-24T16:00:00.000Z",
+      "end": "2026-12-24T18:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
