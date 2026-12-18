@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:23:56.781Z",
+  "generatedAt": "2026-12-18T12:45:41.677Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -30,15 +30,6 @@
       "location": null
     },
     {
-      "title": "ADVENT U VESTIGIUMU",
-      "start": "2026-12-19T08:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "Eko plac",
       "start": "2026-12-19T08:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
@@ -48,8 +39,8 @@
       "location": null
     },
     {
-      "title": "Sanja radionica",
-      "start": "2026-12-19T09:00:00.000Z",
+      "title": "ADVENT U VESTIGIUMU",
+      "start": "2026-12-19T08:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
@@ -69,6 +60,15 @@
       "title": "Habitopia presenting",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Sanja radionica",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
