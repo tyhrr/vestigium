@@ -1,20 +1,11 @@
 {
-  "generatedAt": "2026-12-18T12:45:41.677Z",
+  "generatedAt": "2026-12-18T19:46:02.703Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
       "title": "Dramazona",
       "start": "2026-12-18T17:00:00.000Z",
       "end": "2026-12-18T21:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Makrame Mateja",
-      "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -48,24 +39,6 @@
       "location": null
     },
     {
-      "title": "RAZMJENA ODJEĆE",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Habitopia presenting",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "Sanja radionica",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
@@ -75,7 +48,25 @@
       "location": null
     },
     {
+      "title": "RAZMJENA ODJEĆE",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Učimo hrvatski - za strance",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Habitopia presenting",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
       "allDay": false,
@@ -270,6 +261,15 @@
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Kreativne radionice za djecu",
+      "start": "2026-12-24T17:00:00.000Z",
+      "end": "2026-12-24T18:30:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
       "location": null
     }
   ]
