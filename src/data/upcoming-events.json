@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-17T22:05:41.349Z",
+  "generatedAt": "2026-12-18T05:23:56.781Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
-      "title": "Makrame Mateja",
+      "title": "Dramazona",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T19:00:00.000Z",
+      "end": "2026-12-18T21:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
     },
     {
-      "title": "Dramazona",
+      "title": "Makrame Mateja",
       "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T21:00:00.000Z",
+      "end": "2026-12-18T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -30,15 +30,6 @@
       "location": null
     },
     {
-      "title": "Eko plac",
-      "start": "2026-12-19T08:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "ADVENT U VESTIGIUMU",
       "start": "2026-12-19T08:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
@@ -48,18 +39,9 @@
       "location": null
     },
     {
-      "title": "Učimo hrvatski - za strance",
-      "start": "2026-12-19T09:00:00.000Z",
+      "title": "Eko plac",
+      "start": "2026-12-19T08:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "RAZMJENA ODJEĆE",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -75,7 +57,25 @@
       "location": null
     },
     {
+      "title": "RAZMJENA ODJEĆE",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "Habitopia presenting",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Učimo hrvatski - za strance",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
       "allDay": false,
