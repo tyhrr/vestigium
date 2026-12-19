@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:30:01.717Z",
+  "generatedAt": "2026-12-19T09:13:56.218Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -30,6 +30,15 @@
       "location": null
     },
     {
+      "title": "Habitopia presenting",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
       "title": "RAZMJENA ODJEĆE",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T11:00:00.000Z",
@@ -40,15 +49,6 @@
     },
     {
       "title": "Učimo hrvatski - za strance",
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Habitopia presenting",
       "start": "2026-12-19T09:00:00.000Z",
       "end": "2026-12-19T10:00:00.000Z",
       "allDay": false,
