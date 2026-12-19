@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:00:14.892Z",
+  "generatedAt": "2026-12-19T19:07:08.212Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -9,15 +9,6 @@
       "allDay": true,
       "place": "Brezovica",
       "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "Youth club cijeli prostor",
-      "start": "2026-12-19T13:00:00.000Z",
-      "end": "2026-12-19T16:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
       "location": null
     },
     {
@@ -267,6 +258,15 @@
       "title": "Nives Qi_lightening (cijeli prostor)",
       "start": "2026-12-27T16:30:00.000Z",
       "end": "2026-12-27T18:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Coworking space Marilia",
+      "start": "2026-12-28T08:00:00.000Z",
+      "end": "2026-12-28T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
