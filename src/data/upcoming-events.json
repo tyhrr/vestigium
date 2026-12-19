@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:07:08.212Z",
+  "generatedAt": "2026-12-19T23:52:14.913Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -9,15 +9,6 @@
       "allDay": true,
       "place": "Brezovica",
       "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "Qanah božićna proslava cijeli prostor",
-      "start": "2026-12-19T17:00:00.000Z",
-      "end": "2026-12-19T21:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
       "location": null
     },
     {
@@ -267,6 +258,15 @@
       "title": "Coworking space Marilia",
       "start": "2026-12-28T08:00:00.000Z",
       "end": "2026-12-28T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Tanja dvorana",
+      "start": "2026-12-28T16:30:00.000Z",
+      "end": "2026-12-28T17:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
