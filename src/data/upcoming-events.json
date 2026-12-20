@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-20T12:17:21.459Z",
+  "generatedAt": "2026-12-20T17:24:35.851Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "British Christmas Lunch",
-      "start": "2026-12-20T11:00:00.000Z",
-      "end": "2026-12-20T14:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Artivna cijeli prostor",
       "start": "2026-12-20T17:00:00.000Z",
@@ -267,6 +258,15 @@
       "title": "Yoga Ivana",
       "start": "2026-12-28T19:00:00.000Z",
       "end": "2026-12-28T20:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Klub za osobe starije životne dobi",
+      "start": "2026-12-29T09:00:00.000Z",
+      "end": "2026-12-29T11:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
