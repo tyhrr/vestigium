@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-19T23:52:14.913Z",
+  "generatedAt": "2026-12-20T05:00:37.889Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Adventsko druženje",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "allDay": true,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
     {
       "title": "Lunch set up",
       "start": "2026-12-20T10:00:00.000Z",
@@ -266,6 +257,15 @@
     {
       "title": "Tanja dvorana",
       "start": "2026-12-28T16:30:00.000Z",
+      "end": "2026-12-28T17:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Zelene košarice - ispred Vestigiuma",
+      "start": "2026-12-28T17:00:00.000Z",
       "end": "2026-12-28T17:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
