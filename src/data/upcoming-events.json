@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-20T17:24:35.851Z",
+  "generatedAt": "2026-12-20T21:37:08.931Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Artivna cijeli prostor",
-      "start": "2026-12-20T17:00:00.000Z",
-      "end": "2026-12-20T19:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Zmag 13.30",
       "start": "2026-12-21",
@@ -270,6 +261,15 @@
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Zelene košarice",
+      "start": "2026-12-29T17:00:00.000Z",
+      "end": "2026-12-29T18:00:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
       "location": null
     }
   ]
