@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:37:08.931Z",
+  "generatedAt": "2026-12-21T15:22:12.332Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -7,15 +7,6 @@
       "start": "2026-12-21",
       "end": "2026-12-22",
       "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Coworking space Marilia",
-      "start": "2026-12-21T08:00:00.000Z",
-      "end": "2026-12-21T10:00:00.000Z",
-      "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
       "location": null
@@ -57,39 +48,12 @@
       "location": null
     },
     {
-      "title": "Zelene košarice",
-      "start": "2026-12-22T17:00:00.000Z",
-      "end": "2026-12-22T18:00:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
-    {
       "title": "Podsvjesno crtanje",
       "start": "2026-12-22T17:30:00.000Z",
       "end": "2026-12-22T19:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Gitara",
-      "start": "2026-12-22T18:30:00.000Z",
-      "end": "2026-12-22T19:15:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
-      "location": null
-    },
-    {
-      "title": "Zbor SingInBreza",
-      "start": "2026-12-22T19:15:00.000Z",
-      "end": "2026-12-22T21:15:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
       "location": null
     },
     {
@@ -111,39 +75,12 @@
       "location": null
     },
     {
-      "title": "Interna razmjena Lorena",
-      "start": "2026-12-23T16:00:00.000Z",
-      "end": "2026-12-23T19:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Klub za osobe starije životne dobi",
-      "start": "2026-12-24T09:00:00.000Z",
-      "end": "2026-12-24T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "Textile design, Sol",
       "start": "2026-12-24T16:00:00.000Z",
       "end": "2026-12-24T18:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Kreativne radionice za djecu",
-      "start": "2026-12-24T17:00:00.000Z",
-      "end": "2026-12-24T18:30:00.000Z",
-      "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
       "location": null
     },
     {
@@ -159,33 +96,6 @@
       "title": "Dramazona",
       "start": "2026-12-25T17:00:00.000Z",
       "end": "2026-12-25T21:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Eko plac",
-      "start": "2026-12-26T08:00:00.000Z",
-      "end": "2026-12-26T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Učimo hrvatski - za strance",
-      "start": "2026-12-26T09:00:00.000Z",
-      "end": "2026-12-26T10:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Youth club cijeli prostor",
-      "start": "2026-12-26T13:00:00.000Z",
-      "end": "2026-12-26T16:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -213,15 +123,6 @@
       "title": "Nives Qi_lightening (cijeli prostor)",
       "start": "2026-12-27T16:30:00.000Z",
       "end": "2026-12-27T18:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Coworking space Marilia",
-      "start": "2026-12-28T08:00:00.000Z",
-      "end": "2026-12-28T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
@@ -264,12 +165,111 @@
       "location": null
     },
     {
-      "title": "Zelene košarice",
-      "start": "2026-12-29T17:00:00.000Z",
-      "end": "2026-12-29T18:00:00.000Z",
+      "title": "Obuka AT Ana dvorana",
+      "start": "2026-12-29T17:30:00.000Z",
+      "end": "2026-12-29T19:30:00.000Z",
       "allDay": false,
-      "place": "Brezovica",
-      "address": "Grančarska 2a",
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Podsvjesno crtanje",
+      "start": "2026-12-29T17:30:00.000Z",
+      "end": "2026-12-29T19:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Terapijska Yoga Iva",
+      "start": "2026-12-30T09:45:00.000Z",
+      "end": "2026-12-30T10:45:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Obuka AT Ana dvorana",
+      "start": "2026-12-30T11:30:00.000Z",
+      "end": "2026-12-30T14:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Klub knjige",
+      "start": "2026-12-30T17:00:00.000Z",
+      "end": "2026-12-30T19:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Textile design, Sol",
+      "start": "2026-12-31T16:00:00.000Z",
+      "end": "2026-12-31T18:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Joga Tatjana",
+      "start": "2026-12-31T19:30:00.000Z",
+      "end": "2026-12-31T20:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Dramazona",
+      "start": "2027-01-01T17:00:00.000Z",
+      "end": "2027-01-01T21:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Youth club cijeli prostor",
+      "start": "2027-01-02T13:00:00.000Z",
+      "end": "2027-01-02T16:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Obuka AT Ana",
+      "start": "2027-01-03T12:30:00.000Z",
+      "end": "2027-01-03T14:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Zelene košarice - ispred Vestigiuma",
+      "start": "2027-01-04T17:00:00.000Z",
+      "end": "2027-01-04T17:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Yoga Ivana",
+      "start": "2027-01-04T19:00:00.000Z",
+      "end": "2027-01-04T20:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
       "location": null
     }
   ]
