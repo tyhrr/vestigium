@@ -1,34 +1,7 @@
 {
-  "generatedAt": "2026-12-21T15:22:12.332Z",
+  "generatedAt": "2026-12-22T00:36:20.996Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Zmag 13.30",
-      "start": "2026-12-21",
-      "end": "2026-12-22",
-      "allDay": true,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Zelene košarice - ispred Vestigiuma",
-      "start": "2026-12-21T17:00:00.000Z",
-      "end": "2026-12-21T17:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Yoga Ivana",
-      "start": "2026-12-21T19:00:00.000Z",
-      "end": "2026-12-21T20:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Klub za osobe starije životne dobi",
       "start": "2026-12-22T09:00:00.000Z",
@@ -165,7 +138,7 @@
       "location": null
     },
     {
-      "title": "Obuka AT Ana dvorana",
+      "title": "Podsvjesno crtanje",
       "start": "2026-12-29T17:30:00.000Z",
       "end": "2026-12-29T19:30:00.000Z",
       "allDay": false,
@@ -174,7 +147,7 @@
       "location": null
     },
     {
-      "title": "Podsvjesno crtanje",
+      "title": "Obuka AT Ana dvorana",
       "start": "2026-12-29T17:30:00.000Z",
       "end": "2026-12-29T19:30:00.000Z",
       "allDay": false,
@@ -267,6 +240,33 @@
       "title": "Yoga Ivana",
       "start": "2027-01-04T19:00:00.000Z",
       "end": "2027-01-04T20:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Klub za osobe starije životne dobi",
+      "start": "2027-01-05T09:00:00.000Z",
+      "end": "2027-01-05T11:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Podsvjesno crtanje",
+      "start": "2027-01-05T17:30:00.000Z",
+      "end": "2027-01-05T19:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Terapijska Yoga Iva",
+      "start": "2027-01-06T09:45:00.000Z",
+      "end": "2027-01-06T10:45:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
