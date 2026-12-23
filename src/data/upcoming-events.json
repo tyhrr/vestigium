@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-22T19:19:59.975Z",
+  "generatedAt": "2026-12-23T01:24:44.333Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Podsvjesno crtanje",
-      "start": "2026-12-22T17:30:00.000Z",
-      "end": "2026-12-22T19:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Coworking space Marilia",
       "start": "2026-12-23T08:30:00.000Z",
@@ -120,7 +111,7 @@
       "location": null
     },
     {
-      "title": "Obuka AT Ana dvorana",
+      "title": "Podsvjesno crtanje",
       "start": "2026-12-29T17:30:00.000Z",
       "end": "2026-12-29T19:30:00.000Z",
       "allDay": false,
@@ -129,7 +120,7 @@
       "location": null
     },
     {
-      "title": "Podsvjesno crtanje",
+      "title": "Obuka AT Ana dvorana",
       "start": "2026-12-29T17:30:00.000Z",
       "end": "2026-12-29T19:30:00.000Z",
       "allDay": false,
@@ -267,6 +258,15 @@
       "title": "Textile design, Sol",
       "start": "2027-01-07T16:00:00.000Z",
       "end": "2027-01-07T18:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Kikulu kids—radionica za djecu 6-12god.",
+      "start": "2027-01-07T16:30:00.000Z",
+      "end": "2027-01-07T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
