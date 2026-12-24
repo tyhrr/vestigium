@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-24T01:28:56.553Z",
+  "generatedAt": "2026-12-24T18:45:00.365Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Textile design, Sol",
-      "start": "2026-12-24T16:00:00.000Z",
-      "end": "2026-12-24T18:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Joga Tatjana",
       "start": "2026-12-24T19:30:00.000Z",
@@ -267,6 +258,15 @@
       "title": "Eko plac",
       "start": "2027-01-09T08:00:00.000Z",
       "end": "2027-01-09T10:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "STITCH & BITCH _ kružok za ručni rad",
+      "start": "2027-01-09T09:30:00.000Z",
+      "end": "2027-01-09T12:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
