@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:59:41.352Z",
+  "generatedAt": "2026-12-24T01:28:56.553Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -111,15 +111,6 @@
       "location": null
     },
     {
-      "title": "Terapijska Yoga Iva",
-      "start": "2026-12-30T09:45:00.000Z",
-      "end": "2026-12-30T10:45:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "Obuka AT Ana dvorana",
       "start": "2026-12-30T11:30:00.000Z",
       "end": "2026-12-30T14:30:00.000Z",
@@ -210,15 +201,6 @@
       "location": null
     },
     {
-      "title": "Terapijska Yoga Iva",
-      "start": "2027-01-06T09:45:00.000Z",
-      "end": "2027-01-06T10:45:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
       "title": "Šivanje, Sol",
       "start": "2027-01-06T14:00:00.000Z",
       "end": "2027-01-06T16:00:00.000Z",
@@ -267,6 +249,24 @@
       "title": "Dramazona",
       "start": "2027-01-08T17:00:00.000Z",
       "end": "2027-01-08T21:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Makrame, Fantea",
+      "start": "2027-01-08T17:30:00.000Z",
+      "end": "2027-01-08T19:30:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Eko plac",
+      "start": "2027-01-09T08:00:00.000Z",
+      "end": "2027-01-09T10:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
