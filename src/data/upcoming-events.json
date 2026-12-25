@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-24T18:45:00.365Z",
+  "generatedAt": "2026-12-25T01:20:22.617Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Joga Tatjana",
-      "start": "2026-12-24T19:30:00.000Z",
-      "end": "2026-12-24T20:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Dramazona",
       "start": "2026-12-25T17:00:00.000Z",
@@ -267,6 +258,15 @@
       "title": "STITCH & BITCH _ kružok za ručni rad",
       "start": "2027-01-09T09:30:00.000Z",
       "end": "2027-01-09T12:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Youth club cijeli prostor Improv",
+      "start": "2027-01-09T13:30:00.000Z",
+      "end": "2027-01-09T15:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
