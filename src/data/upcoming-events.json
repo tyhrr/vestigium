@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:43:42.737Z",
+  "generatedAt": "2026-12-26T01:11:44.387Z",
   "timeZone": "Europe/Zagreb",
   "events": [
     {
@@ -66,7 +66,7 @@
       "location": null
     },
     {
-      "title": "Obuka AT Ana dvorana",
+      "title": "Podsvjesno crtanje",
       "start": "2026-12-29T17:30:00.000Z",
       "end": "2026-12-29T19:30:00.000Z",
       "allDay": false,
@@ -75,7 +75,7 @@
       "location": null
     },
     {
-      "title": "Podsvjesno crtanje",
+      "title": "Obuka AT Ana dvorana",
       "start": "2026-12-29T17:30:00.000Z",
       "end": "2026-12-29T19:30:00.000Z",
       "allDay": false,
@@ -122,7 +122,7 @@
     {
       "title": "Obuka AT Ana",
       "start": "2027-01-03T12:30:00.000Z",
-      "end": "2027-01-03T14:30:00.000Z",
+      "end": "2027-01-03T15:30:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
