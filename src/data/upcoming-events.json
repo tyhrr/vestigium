@@ -1,25 +1,7 @@
 {
-  "generatedAt": "2026-12-26T21:50:13.460Z",
+  "generatedAt": "2026-12-27T19:47:47.372Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Obuka AT Ana",
-      "start": "2026-12-27T12:30:00.000Z",
-      "end": "2026-12-27T15:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Nives Qi_lightening (cijeli prostor)",
-      "start": "2026-12-27T16:30:00.000Z",
-      "end": "2026-12-27T18:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Tanja dvorana",
       "start": "2026-12-28T16:30:00.000Z",
@@ -266,6 +248,24 @@
     {
       "title": "Ženski dan Brezovica, dream board",
       "start": "2027-01-10T13:00:00.000Z",
+      "end": "2027-01-10T19:00:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Nives Qi_lightening (dvorana)",
+      "start": "2027-01-10T15:00:00.000Z",
+      "end": "2027-01-10T16:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Ana dvorana",
+      "start": "2027-01-10T17:00:00.000Z",
       "end": "2027-01-10T19:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
