@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-28T22:28:35.323Z",
+  "generatedAt": "2026-12-29T17:16:04.825Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Klub za osobe starije životne dobi",
-      "start": "2026-12-29T09:00:00.000Z",
-      "end": "2026-12-29T11:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Podsvjesno crtanje",
       "start": "2026-12-29T17:30:00.000Z",
@@ -69,6 +60,15 @@
       "title": "Obuka AT Ana",
       "start": "2027-01-03T12:30:00.000Z",
       "end": "2027-01-03T15:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Art terapija Nina",
+      "start": "2027-01-03T16:00:00.000Z",
+      "end": "2027-01-03T18:00:00.000Z",
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
