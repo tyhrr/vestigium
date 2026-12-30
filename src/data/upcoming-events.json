@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-30T17:00:12.954Z",
+  "generatedAt": "2026-12-30T23:38:38.190Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Klub knjige",
-      "start": "2026-12-30T17:00:00.000Z",
-      "end": "2026-12-30T19:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Textile design, Sol",
       "start": "2026-12-31T16:00:00.000Z",
@@ -270,6 +261,15 @@
       "allDay": false,
       "place": "Brezovica",
       "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Podsvjesno crtanje",
+      "start": "2027-01-12T17:30:00.000Z",
+      "end": "2027-01-12T19:30:00.000Z",
+      "allDay": false,
+      "place": "Vrbani",
+      "address": "Rudeška 142",
       "location": null
     }
   ]
