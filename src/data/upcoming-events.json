@@ -1,25 +1,7 @@
 {
-  "generatedAt": "2026-12-30T23:38:38.190Z",
+  "generatedAt": "2026-12-31T23:37:13.656Z",
   "timeZone": "Europe/Zagreb",
   "events": [
-    {
-      "title": "Textile design, Sol",
-      "start": "2026-12-31T16:00:00.000Z",
-      "end": "2026-12-31T18:00:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
-    {
-      "title": "Joga Tatjana",
-      "start": "2026-12-31T19:30:00.000Z",
-      "end": "2026-12-31T20:30:00.000Z",
-      "allDay": false,
-      "place": "Vrbani",
-      "address": "Rudeška 142",
-      "location": null
-    },
     {
       "title": "Obuka AT Ana",
       "start": "2027-01-03T12:30:00.000Z",
@@ -270,6 +252,24 @@
       "allDay": false,
       "place": "Vrbani",
       "address": "Rudeška 142",
+      "location": null
+    },
+    {
+      "title": "Gitara",
+      "start": "2027-01-12T18:30:00.000Z",
+      "end": "2027-01-12T19:15:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
+      "location": null
+    },
+    {
+      "title": "Zbor SingInBreza",
+      "start": "2027-01-12T19:15:00.000Z",
+      "end": "2027-01-12T21:15:00.000Z",
+      "allDay": false,
+      "place": "Brezovica",
+      "address": "Grančarska 2a",
       "location": null
     }
   ]
